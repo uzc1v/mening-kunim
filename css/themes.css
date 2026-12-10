@@ -1,0 +1,57 @@
+/* ===== Dark Mode Theme ===== */
+[data-theme="dark"] {
+  --bg: #0F1115;
+  --card: #1A1D24;
+  --primary: #3B8BFF;
+  --primary-hover: #1677FF;
+  --text: #F0F2F5;
+  --text-secondary: #8B92A5;
+  --border: #2A2F3A;
+  --success: #49AA19;
+  --warning: #D89614;
+  --danger: #E84749;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="dark"] .badge-low { background: #111A2C; color: #3B8BFF; }
+[data-theme="dark"] .badge-medium { background: #2B2111; color: #D89614; }
+[data-theme="dark"] .badge-high { background: #2A1215; color: #E84749; }
+[data-theme="dark"] .badge-study { background: #162312; color: #49AA19; }
+[data-theme="dark"] .badge-work { background: #111A2C; color: #3B8BFF; }
+[data-theme="dark"] .badge-personal { background: #1A1325; color: #9254DE; }
+[data-theme="dark"] .badge-sport { background: #2B2111; color: #D89614; }
+[data-theme="dark"] .badge-other { background: #1F1F1F; color: #A6A6A6; }
+
+[data-theme="dark"] .nav-item.active {
+  background: rgba(59, 139, 255, 0.15);
+}
+
+[data-theme="dark"] .cal-day.today {
+  background: rgba(59, 139, 255, 0.15);
+}
+
+[data-theme="dark"] .mode-btn.active {
+  background: rgba(59, 139, 255, 0.15);
+}
+
+[data-theme="dark"] .form-input,
+[data-theme="dark"] .form-select,
+[data-theme="dark"] .form-textarea {
+  background: var(--card);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+[data-theme="dark"] .toast {
+  background: var(--card);
+  border-color: var(--border);
+}
+
+[data-theme="dark"] .modal {
+  background: var(--card);
+}
+
+[data-theme="dark"] .view-btn.active {
+  background: var(--card);
+}

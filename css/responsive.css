@@ -1,0 +1,182 @@
+/* ===== Responsive ===== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile / small tablet */
+@media (max-width: 768px) {
+  :root {
+    --sidebar-width: 280px;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close {
+    display: flex;
+  }
+
+  .main {
+    margin-left: 0;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .bottom-nav {
+    display: flex;
+  }
+
+  .content {
+    padding: 16px;
+    padding-bottom: calc(var(--bottom-nav-height) + 20px);
+  }
+
+  .topbar {
+    padding: 0 16px;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .greeting-title {
+    font-size: 1.4rem;
+  }
+
+  .timer-display {
+    font-size: 3.5rem;
+  }
+
+  .calendar-grid {
+    gap: 2px;
+  }
+
+  .cal-day {
+    min-height: 40px;
+    padding: 4px 2px;
+  }
+
+  .cal-day-num {
+    font-size: 0.8rem;
+  }
+
+  .task-actions {
+    opacity: 1;
+  }
+
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .quick-add {
+    flex-direction: column;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box {
+    min-width: 100%;
+  }
+
+  .toast-container {
+    left: 12px;
+    right: 12px;
+    max-width: none;
+  }
+
+  .modal {
+    max-width: 100%;
+    border-radius: var(--radius) var(--radius) 0 0;
+    max-height: 85vh;
+  }
+
+  .modal-overlay {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .calendar-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .calendar-nav {
+    justify-content: center;
+  }
+
+  .calendar-views {
+    justify-content: center;
+  }
+
+  .stat-value {
+    font-size: 1.5rem;
+  }
+
+  .chart-container {
+    height: 220px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  .timer-display {
+    font-size: 3rem;
+  }
+
+  .content {
+    padding: 12px;
+    padding-bottom: calc(var(--bottom-nav-height) + 16px);
+  }
+
+  .btn {
+    padding: 10px 14px;
+  }
+
+  .nav-item {
+    padding: 10px 12px;
+  }
+}
+
+/* Large desktop */
+@media (min-width: 1400px) {
+  .content {
+    max-width: 1280px;
+  }
+}
+
+/* Overlay when sidebar open on mobile */
+.sidebar-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 99;
+}
+
+.sidebar-backdrop.visible {
+  display: block;
+}
